@@ -13,6 +13,9 @@ The site is plain HTML with no build step. GitHub Pages serves the `main` branch
 | `/tadka-sort/privacy/` | Privacy policy of Tadka Sort: Color Puzzle |
 | `/rangoli-words/privacy/` | Privacy policy of Rangoli Words |
 | `/rangkari-blocks/privacy/` | Privacy policy of Rangkari Blocks |
+| `/charkhi/privacy/` | Privacy policy of Charkhi |
+| `/bidri-tiles/privacy/` | Privacy policy of Bidri Tiles |
+| `/moti-pop/privacy/` | Privacy policy of Moti Pop |
 | `/thappa-blocks/privacy/`, `/block-print-puzzle/privacy/` | Send visitors to the Rangkari Blocks policy (the game's old names) |
 
 Each game has one folder named after the game, with its pages inside:
