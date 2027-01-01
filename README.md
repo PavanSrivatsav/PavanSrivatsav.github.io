@@ -16,6 +16,7 @@ The site is plain HTML with no build step. GitHub Pages serves the `main` branch
 | `/charkhi/privacy/` | Privacy policy of Charkhi |
 | `/bidri-tiles/privacy/` | Privacy policy of Bidri Tiles |
 | `/moti-pop/privacy/` | Privacy policy of Moti Pop |
+| `/pathshala-puzzles/privacy/` | Privacy policy of Pathshala Puzzles |
 | `/thappa-blocks/privacy/`, `/block-print-puzzle/privacy/` | Send visitors to the Rangkari Blocks policy (the game's old names) |
 
 Each game has one folder named after the game, with its pages inside:
