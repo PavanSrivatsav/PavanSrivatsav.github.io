@@ -17,6 +17,11 @@ The site is plain HTML with no build step. GitHub Pages serves the `main` branch
 | `/bidri-tiles/privacy/` | Privacy policy of Bidri Tiles |
 | `/moti-pop/privacy/` | Privacy policy of Moti Pop |
 | `/pathshala-puzzles/privacy/` | Privacy policy of Pathshala Puzzles |
+| `/kolam-loop/privacy/` | Privacy policy of Kolam Loop |
+| `/mossgold/privacy/` | Privacy policy of Mossgold |
+| `/mithai-box/privacy/` | Privacy policy of Mithai Box |
+| `/darbar/privacy/` | Privacy policy of Darbar |
+| `/bahi-khata-sums/privacy/` | Privacy policy of Bahi-Khata Sums |
 | `/thappa-blocks/privacy/`, `/block-print-puzzle/privacy/` | Send visitors to the Rangkari Blocks policy (the game's old names) |
 
 Each game has one folder named after the game, with its pages inside:
